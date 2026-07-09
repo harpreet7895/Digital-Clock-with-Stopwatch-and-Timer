@@ -187,7 +187,7 @@ timer_entry.pack()
 timer_entry.insert(0, "60")
 
 timer_label = tk.Label(
-    root,
+    timer_tab,
     text="00:00",
     font=("Arial", 30,"bold"),
      bg="#EAF4FC",
