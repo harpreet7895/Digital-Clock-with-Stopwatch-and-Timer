@@ -13,5 +13,9 @@ A desktop application developed in python using Tkinter.
 - Python
 - Tkinter
 
+## How to Run
+1. Install python
+2. Run 'main.py'
+
 ## Author
 Harpreet Kaur
