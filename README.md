@@ -17,16 +17,5 @@ A desktop application developed in python using Tkinter.
 1. Install python
 2. Run 'main.py'
 
-## Screenshots
-
-### Digital Clock
-![Clock](clock.png)
-
-### Stopwatch
-![Stopwatch](stopwatch.png)
-
-### Timer 
-![Timer](timer.png)
-
 ## Author
 Harpreet Kaur
